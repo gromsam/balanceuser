@@ -1,0 +1,12 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Http\Controllers\Api;
+
+use App\Http\Controllers\Controller;
+
+/**
+ * Base controller for JSON API endpoints. Application and domain rules live in UseCases, not here.
+ */
+abstract class ApiController extends Controller {}
